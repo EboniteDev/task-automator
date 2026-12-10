@@ -34,9 +34,9 @@ The same sample can serve two opposite goals, and the skill decides which one ap
 ## Usage
 
 Attach the skill and a sample of what you want replicated, then describe the new task:
-
-> Follow the attached skill. Here are two examples of the output I want. Now produce the same kind of output for [new subject].
-
+~~~
+Follow the attached skill. Here are two examples of the output I want. Now produce the same kind of output for [new subject].
+~~~
 If the sample is missing or unreadable, the skill says so in one line and asks for it, instead of guessing.
 
 ## Design principles

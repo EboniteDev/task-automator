@@ -1,4 +1,4 @@
-# Task Automator
+# What it is
 
 A Claude Agent Skill that replicates the style and editorial choices of a sample document on a new subject or task.
 
@@ -25,21 +25,11 @@ The same sample can serve two opposite goals, and the skill decides which one ap
 - Produces the final text in one pass, in a clean format you can paste as is.
 - Closes with a short reasoning note you can delete: assumptions, key choices, and any contradiction between pages.
 
-## When to use it
+## Use cases
 
 - Turning a sample deck, article or report into new output in the same style.
 - Repeating a structured extraction or restatement across many sources.
 - Any task where you want a strong first draft to refine, not a blank page.
-
-## Install
-
-Copy the `SKILL.md` file into your skills folder:
-
-```
-.claude/skills/task-automator/SKILL.md
-```
-
-Or upload it as a custom skill in Claude. The file uses the standard Agent Skills format with YAML frontmatter.
 
 ## Usage
 
@@ -56,7 +46,3 @@ If the sample is missing or unreadable, the skill says so in one line and asks f
 - Distinctive themes in create mode, identical fields in replicate mode.
 - Reasoning stays separate from the draft, so it can be removed.
 - The human refines; the skill gets the draft close.
-
-## License
-
-MIT. Use it, fork it, adapt it.
